@@ -43,8 +43,7 @@ their USN, or set of records by each branch, or by the company name.
 
 ---
 
-Go through Gautham_PMS_report.pdf to understand more
-It has complete information regarding the project and its Implementation
+
 
 ---
 
